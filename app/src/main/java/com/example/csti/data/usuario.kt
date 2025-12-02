@@ -8,5 +8,6 @@ data class usuario(
     val id_usuario: String = "",
     val nombre: String = "",
     val nombre_usuario: String = "",
-    val rol: String = ""
+    val rol: String = "",
+    val name: String = ""
 )
