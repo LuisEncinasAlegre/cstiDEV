@@ -99,7 +99,7 @@ fun MainScreenAdmin(navController: NavController, mainViewModel: MainViewModel =
                 modifier = Modifier.weight(1f),
                 colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF1f3b3c))
             ) {
-                Text("Cerrar Sesión", color = Color.White, fontSize = 10.sp)
+                Text("Cerrar Sesión, adios bye", color = Color.White, fontSize = 10.sp)
             }
         }
         Row(
